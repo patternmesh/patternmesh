@@ -9,6 +9,7 @@
     "test:coverage": "turbo run test:coverage",
     "lint": "eslint .",
     "typecheck": "turbo run typecheck",
+    "verify": "bash scripts/verify.sh",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "docs:api": "typedoc --options typedoc.core.json && typedoc --options typedoc.adapter.json && typedoc --options typedoc.streams.json",
