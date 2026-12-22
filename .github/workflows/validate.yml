@@ -112,3 +112,7 @@ jobs:
       - name: Smoke test tarballs
         if: ${{ inputs.run-static-checks }}
         run: pnpm smoke:pack
+
+      - name: Documentation examples
+        if: ${{ inputs.run-static-checks && hashFiles('scripts/check-doc-examples.mjs') != '' }}
+        run: node scripts/check-doc-examples.mjs

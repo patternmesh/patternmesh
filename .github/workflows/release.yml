@@ -19,6 +19,8 @@ jobs:
       coverage-artifact-name: "coverage-lcov-release"
 
   release:
+    # Runs in the canonical repository only, not in a fork or a copy.
+    if: github.repository == 'patternmesh/patternmesh'
     needs: validate
     runs-on: ubuntu-latest
     steps:

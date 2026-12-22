@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    # Runs in the canonical repository only, not in a fork or a copy.
+    if: github.repository == 'patternmesh/patternmesh'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -36,6 +38,8 @@ jobs:
           path: site
 
   deploy:
+    # Runs in the canonical repository only, not in a fork or a copy.
+    if: github.repository == 'patternmesh/patternmesh'
     needs: build
     runs-on: ubuntu-latest
     environment:

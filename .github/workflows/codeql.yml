@@ -10,6 +10,8 @@ on:
 
 jobs:
   analyze:
+    # Runs in the canonical repository only, not in a fork or a copy.
+    if: github.repository == 'patternmesh/patternmesh'
     runs-on: ubuntu-latest
     permissions:
       actions: read
